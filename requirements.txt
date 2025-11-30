@@ -1,0 +1,38 @@
+# Core Data Manipulation
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Big Data Processing
+dask[complete]>=2023.5.0
+dask[dataframe]>=2023.5.0
+
+# Data Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+
+# Jupyter Environment
+jupyter>=1.0.0
+notebook>=6.5.0
+ipykernel>=6.22.0
+ipywidgets>=8.0.0
+
+# Progress Bars
+tqdm>=4.65.0
+
+# File Format Support
+pyarrow>=12.0.0          # For Parquet files
+
+# Performance Monitoring
+psutil>=5.9.0            # Monitor RAM usage
+
+# Data Quality
+missingno>=0.5.2         # Visualize missing data
+
+
+# Utilities
+python-dotenv>=1.0.0     # Environment variables
+requests>=2.31.0         # HTTP requests
+
+# Code Quality
+pylint>=2.17.0           # Code analysis
